@@ -2,6 +2,8 @@
 
 [![CI - PR - Build & Test](https://github.com/danielealbano/mcp-for-azure-devops-boards/actions/workflows/ci-pr-build-and-test.yml/badge.svg)](https://github.com/danielealbano/mcp-for-azure-devops-boards/actions/workflows/ci-pr-build-and-test.yml)
 [![CD - Tag - Build & Release](https://github.com/danielealbano/mcp-for-azure-devops-boards/actions/workflows/cd-tag-build-and-release.yml/badge.svg)](https://github.com/danielealbano/mcp-for-azure-devops-boards/actions/workflows/cd-tag-build-and-release.yml)
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-danielealbano-mcp-for-azure-devops-boards-5de75906/badge.svg)](https://www.tensorblock.co/mcp/servers/github-danielealbano-mcp-for-azure-devops-boards-5de75906)
+
 
 <a href="https://glama.ai/mcp/servers/@danielealbano/mcp-for-azure-devops">
   <img width="380" height="200" src="https://glama.ai/mcp/servers/@danielealbano/mcp-for-azure-devops/badge" />
